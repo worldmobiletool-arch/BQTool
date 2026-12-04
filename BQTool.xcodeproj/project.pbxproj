@@ -27,26 +27,26 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		1A0000000000000000000010 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		1A0000000000000000000011 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
-		1A0000000000000000000012 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		1A0000000000000000000013 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
-		1A0000000000000000000014 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
-		1A0000000000000000000015 /* AuthVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthVC.h; sourceTree = "<group>"; };
-		1A0000000000000000000016 /* AuthVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthVC.m; sourceTree = "<group>"; };
-		1A0000000000000000000017 /* FilesVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FilesVC.h; sourceTree = "<group>"; };
-		1A0000000000000000000018 /* FilesVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FilesVC.m; sourceTree = "<group>"; };
-		1A0000000000000000000019 /* ContainerListVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ContainerListVC.h; sourceTree = "<group>"; };
-		1A000000000000000000001A /* ContainerListVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ContainerListVC.m; sourceTree = "<group>"; };
-		1A000000000000000000001B /* ContainerBrowseVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ContainerBrowseVC.h; sourceTree = "<group>"; };
-		1A000000000000000000001C /* ContainerBrowseVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ContainerBrowseVC.m; sourceTree = "<group>"; };
-		1A000000000000000000001D /* FileViewVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FileViewVC.h; sourceTree = "<group>"; };
-		1A000000000000000000001E /* FileViewVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FileViewVC.m; sourceTree = "<group>"; };
-		1A000000000000000000001F /* BQBusyView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQBusyView.h; sourceTree = "<group>"; };
-		1A0000000000000000000020 /* BQBusyView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQBusyView.m; sourceTree = "<group>"; };
-		1A0000000000000000000021 /* BQCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQCore.h; sourceTree = "<group>"; };
-		1A0000000000000000000022 /* BQCore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQCore.m; sourceTree = "<group>"; };
-		1A0000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000000000000000000010 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/main.m; sourceTree = "<group>"; };
+		1A0000000000000000000011 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/AppDelegate.h; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/AppDelegate.m; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/SceneDelegate.h; sourceTree = "<group>"; };
+		1A0000000000000000000014 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/SceneDelegate.m; sourceTree = "<group>"; };
+		1A0000000000000000000015 /* AuthVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/AuthVC.h; sourceTree = "<group>"; };
+		1A0000000000000000000016 /* AuthVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/AuthVC.m; sourceTree = "<group>"; };
+		1A0000000000000000000017 /* FilesVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/FilesVC.h; sourceTree = "<group>"; };
+		1A0000000000000000000018 /* FilesVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/FilesVC.m; sourceTree = "<group>"; };
+		1A0000000000000000000019 /* ContainerListVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/ContainerListVC.h; sourceTree = "<group>"; };
+		1A000000000000000000001A /* ContainerListVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/ContainerListVC.m; sourceTree = "<group>"; };
+		1A000000000000000000001B /* ContainerBrowseVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/ContainerBrowseVC.h; sourceTree = "<group>"; };
+		1A000000000000000000001C /* ContainerBrowseVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/ContainerBrowseVC.m; sourceTree = "<group>"; };
+		1A000000000000000000001D /* FileViewVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/FileViewVC.h; sourceTree = "<group>"; };
+		1A000000000000000000001E /* FileViewVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/FileViewVC.m; sourceTree = "<group>"; };
+		1A000000000000000000001F /* BQBusyView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/BQBusyView.h; sourceTree = "<group>"; };
+		1A0000000000000000000020 /* BQBusyView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/BQBusyView.m; sourceTree = "<group>"; };
+		1A0000000000000000000021 /* BQCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQTool/BQCore.h; sourceTree = "<group>"; };
+		1A0000000000000000000022 /* BQCore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQTool/BQCore.m; sourceTree = "<group>"; };
+		1A0000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = BQTool/Info.plist; sourceTree = "<group>"; };
 		1A0000000000000000000024 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = BQTool/Base.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1A0000000000000000000025 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = BQTool/ru.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1A0000000000000000000026 /* AppIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BQTool/AppIcon.png; sourceTree = "<group>"; };
