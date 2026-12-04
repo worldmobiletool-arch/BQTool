@@ -1,0 +1,277 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000030 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000010 /* main.m */; };
+		1A0000000000000000000031 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000012 /* AppDelegate.m */; };
+		1A0000000000000000000032 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000014 /* SceneDelegate.m */; };
+		1A0000000000000000000033 /* AuthVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000016 /* AuthVC.m */; };
+		1A0000000000000000000034 /* FilesVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000018 /* FilesVC.m */; };
+		1A0000000000000000000035 /* ContainerListVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000001A /* ContainerListVC.m */; };
+		1A0000000000000000000036 /* ContainerBrowseVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000001C /* ContainerBrowseVC.m */; };
+		1A0000000000000000000037 /* FileViewVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000001E /* FileViewVC.m */; };
+		1A0000000000000000000038 /* BQBusyView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000020 /* BQBusyView.m */; };
+		1A0000000000000000000039 /* BQCore.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000022 /* BQCore.m */; };
+		1A000000000000000000003A /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000023 /* Info.plist */; };
+		1A000000000000000000003B /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000024 /* Localizable.strings */; };
+		1A000000000000000000003C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000025 /* Localizable.strings */; };
+		1A000000000000000000003D /* AppIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000026 /* AppIcon.png */; };
+		1A000000000000000000003E /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000027 /* UIKit.framework */; };
+		1A000000000000000000003F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000028 /* Foundation.framework */; };
+		1A0000000000000000000040 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000029 /* Security.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000010 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		1A0000000000000000000011 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		1A0000000000000000000014 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		1A0000000000000000000015 /* AuthVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuthVC.h; sourceTree = "<group>"; };
+		1A0000000000000000000016 /* AuthVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AuthVC.m; sourceTree = "<group>"; };
+		1A0000000000000000000017 /* FilesVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FilesVC.h; sourceTree = "<group>"; };
+		1A0000000000000000000018 /* FilesVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FilesVC.m; sourceTree = "<group>"; };
+		1A0000000000000000000019 /* ContainerListVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ContainerListVC.h; sourceTree = "<group>"; };
+		1A000000000000000000001A /* ContainerListVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ContainerListVC.m; sourceTree = "<group>"; };
+		1A000000000000000000001B /* ContainerBrowseVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ContainerBrowseVC.h; sourceTree = "<group>"; };
+		1A000000000000000000001C /* ContainerBrowseVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ContainerBrowseVC.m; sourceTree = "<group>"; };
+		1A000000000000000000001D /* FileViewVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FileViewVC.h; sourceTree = "<group>"; };
+		1A000000000000000000001E /* FileViewVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FileViewVC.m; sourceTree = "<group>"; };
+		1A000000000000000000001F /* BQBusyView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQBusyView.h; sourceTree = "<group>"; };
+		1A0000000000000000000020 /* BQBusyView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQBusyView.m; sourceTree = "<group>"; };
+		1A0000000000000000000021 /* BQCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BQCore.h; sourceTree = "<group>"; };
+		1A0000000000000000000022 /* BQCore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BQCore.m; sourceTree = "<group>"; };
+		1A0000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000000000000000000024 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = Base.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1A0000000000000000000025 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1A0000000000000000000026 /* AppIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AppIcon.png; sourceTree = "<group>"; };
+		1A0000000000000000000027 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		1A0000000000000000000028 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		1A0000000000000000000029 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		1A000000000000000000000F /* BQTool.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BQTool.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A000000000000000000003E /* UIKit.framework in Frameworks */,
+				1A000000000000000000003F /* Foundation.framework in Frameworks */,
+				1A0000000000000000000040 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000010 /* main.m */,
+				1A0000000000000000000011 /* AppDelegate.h */,
+				1A0000000000000000000012 /* AppDelegate.m */,
+				1A0000000000000000000013 /* SceneDelegate.h */,
+				1A0000000000000000000014 /* SceneDelegate.m */,
+				1A0000000000000000000015 /* AuthVC.h */,
+				1A0000000000000000000016 /* AuthVC.m */,
+				1A0000000000000000000017 /* FilesVC.h */,
+				1A0000000000000000000018 /* FilesVC.m */,
+				1A0000000000000000000019 /* ContainerListVC.h */,
+				1A000000000000000000001A /* ContainerListVC.m */,
+				1A000000000000000000001B /* ContainerBrowseVC.h */,
+				1A000000000000000000001C /* ContainerBrowseVC.m */,
+				1A000000000000000000001D /* FileViewVC.h */,
+				1A000000000000000000001E /* FileViewVC.m */,
+				1A000000000000000000001F /* BQBusyView.h */,
+				1A0000000000000000000020 /* BQBusyView.m */,
+				1A0000000000000000000021 /* BQCore.h */,
+				1A0000000000000000000022 /* BQCore.m */,
+				1A0000000000000000000023 /* Info.plist */,
+				1A0000000000000000000024 /* Localizable.strings */,
+				1A0000000000000000000025 /* Localizable.strings */,
+				1A0000000000000000000026 /* AppIcon.png */,
+				1A0000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A000000000000000000000F /* BQTool.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000003 /* BQTool */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A000000000000000000000A /* Build configuration list for PBXNativeTarget "BQTool" */;
+			buildPhases = (
+				1A0000000000000000000004 /* Sources */,
+				1A0000000000000000000005 /* Frameworks */,
+				1A0000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BQTool;
+			productName = BQTool;
+			productReference = 1A000000000000000000000F /* BQTool.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1A0000000000000000000003 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A0000000000000000000009 /* Build configuration list for PBXProject "BQTool" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ru,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000007;
+			productRefGroup = 1A0000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000003 /* BQTool */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A000000000000000000003B /* Localizable.strings in Resources */,
+				1A000000000000000000003C /* Localizable.strings in Resources */,
+				1A000000000000000000003D /* AppIcon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000030 /* main.m in Sources */,
+				1A0000000000000000000031 /* AppDelegate.m in Sources */,
+				1A0000000000000000000032 /* SceneDelegate.m in Sources */,
+				1A0000000000000000000033 /* AuthVC.m in Sources */,
+				1A0000000000000000000034 /* FilesVC.m in Sources */,
+				1A0000000000000000000035 /* ContainerListVC.m in Sources */,
+				1A0000000000000000000036 /* ContainerBrowseVC.m in Sources */,
+				1A0000000000000000000037 /* FileViewVC.m in Sources */,
+				1A0000000000000000000038 /* BQBusyView.m in Sources */,
+				1A0000000000000000000039 /* BQCore.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		1A000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		1A000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 252;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BQTool/Info.plist;
+				MARKETING_VERSION = 2.5.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kamui.escape;
+				PRODUCT_NAME = BQTool;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1A000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 252;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BQTool/Info.plist;
+				MARKETING_VERSION = 2.5.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kamui.escape;
+				PRODUCT_NAME = BQTool;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000000000000000000009 /* Build configuration list for PBXProject "BQTool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000B /* Debug */,
+				1A000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A000000000000000000000A /* Build configuration list for PBXNativeTarget "BQTool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000D /* Debug */,
+				1A000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000002 /* Project object */;
+}

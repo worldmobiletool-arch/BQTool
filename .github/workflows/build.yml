@@ -1,0 +1,54 @@
+# ============================================================
+# iDevicePro TEAM
+# DEVELOPER: SHERZOD99
+# ============================================================
+name: Build IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode
+        run: xcodebuild -version
+
+      - name: Build unsigned .app
+        run: |
+          set -e
+          xcodebuild \
+            -project BQTool.xcodeproj \
+            -scheme BQTool \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Package IPA
+        run: |
+          set -e
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/BQTool.app Payload/
+          zip -qr BQTool.ipa Payload
+          echo "Built IPA:"
+          ls -lh BQTool.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BQTool-IPA
+          path: BQTool.ipa
+          if-no-files-found: error
+
+# ============================================================
+# iDevicePro TEAM DEVELOPER (SHERZOD99)
+# ============================================================

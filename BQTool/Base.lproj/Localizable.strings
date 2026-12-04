@@ -1,0 +1,33 @@
+/* ============================================================
+ * iDevicePro TEAM
+ * DEVELOPER: SHERZOD99
+ * ============================================================ */
+"FixFMI" = "FixFMI";
+"Files" = "Files";
+"Containers" = "Containers";
+"Unique ID for this device" = "Unique ID for this device";
+"Fix FMI" = "Fix FMI";
+"Working..." = "Working...";
+"Processing FMIPStateInfo.plist..." = "Processing FMIPStateInfo.plist...";
+"Fix FMI Successfully!" = "Fix FMI Successfully!";
+"Fix FMI Error! %@" = "Fix FMI Error! %@";
+"Cannot read FMIPStateInfo.plist" = "Cannot read FMIPStateInfo.plist";
+"Invalid plist dictionary" = "Invalid plist dictionary";
+"Serialize failed" = "Serialize failed";
+"Write failed" = "Write failed";
+"not loaded yet." = "Not loaded yet.";
+"Directory" = "Directory";
+"Delete" = "Delete";
+"The selected file is empty." = "The selected file is empty.";
+"Import failed" = "Import failed";
+"OK" = "OK";
+"Binary file" = "Binary file";
+"read failed" = "read failed";
+"Saved" = "Saved";
+"Save failed" = "Save failed";
+"escape failed (%lld)" = "escape failed (%lld)";
+"Full MCM container access: app data, app groups, system groups and system data." = "Full MCM container access: app data, app groups, system groups and system data.";
+/* ============================================================
+ * iDevicePro TEAM
+ * DEVELOPER: SHERZOD99
+ * ============================================================ */

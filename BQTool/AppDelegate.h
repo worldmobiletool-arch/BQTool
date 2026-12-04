@@ -1,0 +1,13 @@
+/* ============================================================
+ * iDevicePro TEAM
+ * DEVELOPER: SHERZOD99
+ * ============================================================ */
+#import <UIKit/UIKit.h>
+
+@interface AppDelegate : UIResponder <UIApplicationDelegate>
+@property (nonatomic, strong) UIWindow *window;
+@end
+/* ============================================================
+ * iDevicePro TEAM
+ * DEVELOPER: SHERZOD99
+ * ============================================================ */

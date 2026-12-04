@@ -1,0 +1,33 @@
+/* ============================================================
+ * iDevicePro TEAM
+ * DEVELOPER: SHERZOD99
+ * ============================================================ */
+"FixFMI" = "FixFMI";
+"Files" = "Файлы";
+"Containers" = "Контейнеры";
+"Unique ID for this device" = "Уникальный ID этого устройства";
+"Fix FMI" = "Исправить FMI";
+"Working..." = "Работаю...";
+"Processing FMIPStateInfo.plist..." = "Обработка FMIPStateInfo.plist...";
+"Fix FMI Successfully!" = "FMI успешно исправлен!";
+"Fix FMI Error! %@" = "Ошибка исправления FMI! %@";
+"Cannot read FMIPStateInfo.plist" = "Не удалось прочитать FMIPStateInfo.plist";
+"Invalid plist dictionary" = "Некорректный словарь plist";
+"Serialize failed" = "Сериализация не удалась";
+"Write failed" = "Ошибка записи";
+"not loaded yet." = "Ещё не загружено.";
+"Directory" = "Папка";
+"Delete" = "Удалить";
+"The selected file is empty." = "Выбранный файл пуст.";
+"Import failed" = "Ошибка импорта";
+"OK" = "ОК";
+"Binary file" = "Двоичный файл";
+"read failed" = "Ошибка чтения";
+"Saved" = "Сохранено";
+"Save failed" = "Ошибка сохранения";
+"escape failed (%lld)" = "Не удалось получить доступ (%lld)";
+"Full MCM container access: app data, app groups, system groups and system data." = "Полный доступ к контейнерам MCM: данные приложений, группы приложений, системные группы и системные данные.";
+/* ============================================================
+ * iDevicePro TEAM
+ * DEVELOPER: SHERZOD99
+ * ============================================================ */
