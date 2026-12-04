@@ -100,7 +100,7 @@
 trailingSwipeActionsConfigurationForRowAtIndexPath:(NSIndexPath *)indexPath {
     __weak typeof(self) weakSelf = self;
     UIContextualAction *del = [UIContextualAction contextualActionWithStyle:UIContextualActionStyleDestructive
-        title:BQLocalizedString(@"Delete") handler:^(UIContextualAction *a, UIView *v, BOOL (^completion)(BOOL)){
+        title:BQLocalizedString(@"Delete") handler:^(UIContextualAction *a, UIView *v, void (^completion)(BOOL)){
             NSDictionary *e = weakSelf.entries[indexPath.row];
             NSString *container = weakSelf.container;
             NSString *rel = e[@"rel"];
