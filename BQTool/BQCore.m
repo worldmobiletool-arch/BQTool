@@ -54,7 +54,7 @@ void BQLog(NSString *format, ...){
         gLogLock = [[NSLock alloc] init];
     });
 
-    gLogLock.lock();
+    [gLogLock lock];
     NSString *line = [NSString stringWithFormat:@"[bqtool] %@\n", msg];
     NSFileHandle *fh = [NSFileHandle fileHandleForUpdatingAtPath:gLogPath];
     if(!fh){
@@ -66,7 +66,7 @@ void BQLog(NSString *format, ...){
         [fh writeData:[line dataUsingEncoding:NSUTF8StringEncoding]];
     } @catch (__unused NSException *e) {}
     [fh closeFile];
-    gLogLock.unlock();
+    [gLogLock unlock];
 
     NSLog(@"[bqtool] %@", msg);
 }
